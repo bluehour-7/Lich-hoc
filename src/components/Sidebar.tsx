@@ -135,9 +135,11 @@ export function Sidebar({
 
         <div className="space-y-1.5">
           {typeof window !== 'undefined' &&
-            window.location.protocol !== 'file:' && (
+            window.location.protocol !== 'file:' &&
+            !(window as unknown as { __STANDALONE_HTML__?: boolean })
+              .__STANDALONE_HTML__ && (
               <a
-                href="/ke-hoach-on-thi-thang-1-2027.html"
+                href="./ke-hoach-on-thi-thang-1-2027.html"
                 download="ke-hoach-on-thi-thang-1-2027.html"
                 className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold text-white dark:text-[#0B1117] bg-[#166543] dark:bg-[#47C18C] hover:opacity-92 transition-opacity whitespace-nowrap shrink-0 cursor-pointer"
               >
