@@ -1,0 +1,6 @@
+{
+  "name": "Kế hoạch ôn thi tháng 1/2027",
+  "description": "Ứng dụng lập lịch ôn thi tháng 1/2027 hiện đại với đếm ngược ngày thi, đồng hồ tập trung, checklist 6 tuần và sổ câu sai lặp lại ngắt quãng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

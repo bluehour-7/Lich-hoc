@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kế hoạch ôn thi tháng 1/2027 · Phiên bản Giáng sinh</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{
+  --bg:#f6f3ee;
+  --bg-glow:radial-gradient(900px 420px at 50% -60px, rgba(185,38,48,.13), transparent 70%),
+             radial-gradient(700px 380px at 88% 12%, rgba(22,101,67,.11), transparent 65%),
+             radial-gradient(650px 360px at 12% 18%, rgba(212,155,43,.13), transparent 65%);
+  --panel:#ffffff;
+  --panel-2:#fbf8f3;
+  --ink:#1b2420;
+  --mute:#5b6962;
+  --line:#e3dcd0;
+  --pine:#166543;
+  --pine-soft:rgba(22,101,67,.10);
+  --crimson:#b92630;
+  --crimson-soft:rgba(185,38,48,.10);
+  --gold:#b7791f;
+  --gold-soft:rgba(212,155,43,.14);
+  --shadow:0 10px 28px -18px rgba(24,39,32,.22), 0 1px 2px rgba(24,39,32,.05);
+  --snow-opacity:.45;
+  --doodle-opacity:.13;
+}
+
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1714;
+    --bg-glow:radial-gradient(920px 440px at 50% -70px, rgba(224,72,82,.17), transparent 70%),
+               radial-gradient(720px 400px at 90% 10%, rgba(46,160,112,.14), transparent 65%),
+               radial-gradient(680px 380px at 10% 20%, rgba(240,185,75,.12), transparent 65%);
+    --panel:#14231e;
+    --panel-2:#192b25;
+    --ink:#edf3ef;
+    --mute:#9bb0a6;
+    --line:#253b33;
+    --pine:#47c18c;
+    --pine-soft:rgba(71,193,140,.14);
+    --crimson:#ff6b75;
+    --crimson-soft:rgba(255,107,117,.15);
+    --gold:#f3be57;
+    --gold-soft:rgba(243,190,87,.14);
+    --shadow:0 14px 32px -18px rgba(0,0,0,.65), 0 1px 2px rgba(0,0,0,.4);
+    --snow-opacity:.28;
+    --doodle-opacity:.10;
+  }
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  background-color:var(--bg);
+  background-image:var(--bg-glow);
+  color:var(--ink);
+  font:16px/1.62 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  min-height:100dvh;
+  position:relative;
+  overflow-x:hidden;
+}
+
+.garland{
+  height:6px;
+  background:repeating-linear-gradient(
+    90deg,
+    var(--crimson) 0 18px,
+    var(--gold) 18px 36px,
+    var(--pine) 36px 54px
+  );
+  opacity:.92;
+  position:relative;
+  z-index:2;
+}
+
+/* Họa tiết hình minh họa Giáng sinh cute lặp lại chìm ở nền */
+.cute-doodle-bg{
+  pointer-events:none;
+  position:fixed;
+  inset:0;
+  z-index:0;
+  opacity:var(--doodle-opacity);
+  background-repeat:repeat;
+  background-size:260px 260px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- Cay thong cute --%3E%3Cg transform='translate(34,26)'%3E%3Cpolygon points='24,4 6,28 16,28 4,48 44,48 32,28 42,28' fill='%23166543' stroke='%23166543' stroke-width='2'/%3E%3Crect x='20' y='48' width='8' height='8' rx='2' fill='%23b7791f'/%3E%3Ccircle cx='24' cy='2' r='3.5' fill='%23d49b2b'/%3E%3Ccircle cx='18' cy='24' r='2.2' fill='%23b92630'/%3E%3Ccircle cx='30' cy='38' r='2.2' fill='%23f3be57'/%3E%3Ccircle cx='15' cy='41' r='2' fill='%23ffffff'/%3E%3C/g%3E%3C!-- Nguoi tuyet cute --%3E%3Cg transform='translate(166,32)'%3E%3Ccircle cx='24' cy='42' r='15' fill='%23ffffff' stroke='%235b6962' stroke-width='2'/%3E%3Ccircle cx='24' cy='20' r='11' fill='%23ffffff' stroke='%235b6962' stroke-width='2'/%3E%3Crect x='14' y='28' width='20' height='5' rx='2.5' fill='%23b92630'/%3E%3Crect x='28' y='31' width='5' height='11' rx='2' fill='%23b92630'/%3E%3Ccircle cx='20' cy='18' r='1.5' fill='%231b2420'/%3E%3Ccircle cx='28' cy='18' r='1.5' fill='%231b2420'/%3E%3Cpolygon points='24,20 31,22 24,23.5' fill='%23e07a22'/%3E%3Crect x='16' y='5' width='16' height='6' rx='2' fill='%23166543'/%3E%3C/g%3E%3C!-- Banh quy gung Gingerbread --%3E%3Cg transform='translate(102,118)'%3E%3Ccircle cx='22' cy='14' r='9' fill='%23c67d3b'/%3E%3Cpath d='M8,28 C8,24 36,24 36,28 L33,33 L29,31 L29,48 L24,48 L24,38 L20,38 L20,48 L15,48 L15,31 L11,33 Z' fill='%23c67d3b'/%3E%3Ccircle cx='19' cy='12' r='1.4' fill='%23ffffff'/%3E%3Ccircle cx='25' cy='12' r='1.4' fill='%23ffffff'/%3E%3Cpath d='M19,16 Q22,19 25,16' stroke='%23ffffff' stroke-width='1.6'/%3E%3Ccircle cx='22' cy='29' r='1.8' fill='%23b92630'/%3E%3Ccircle cx='22' cy='35' r='1.8' fill='%23166543'/%3E%3C/g%3E%3C!-- Hop qua nho --%3E%3Cg transform='translate(32,168)'%3E%3Crect x='8' y='16' width='26' height='22' rx='4' fill='%23b92630'/%3E%3Crect x='19' y='16' width='4' height='22' fill='%23f3be57'/%3E%3Crect x='8' y='25' width='26' height='4' fill='%23f3be57'/%3E%3Cpath d='M21,16 C14,8 10,14 17,16 M21,16 C28,8 32,14 25,16' stroke='%23f3be57' stroke-width='2.2'/%3E%3C/g%3E%3C!-- Tat Giang sinh & Sao --%3E%3Cg transform='translate(174,166)'%3E%3Cpath d='M16,8 L30,8 L30,26 C30,34 22,38 14,38 C9,38 6,35 6,31 C6,27 10,24 16,24 Z' fill='%23b92630'/%3E%3Crect x='14' y='6' width='18' height='6' rx='3' fill='%23ffffff' stroke='%235b6962' stroke-width='1.5'/%3E%3Cpolygon points='44,12 46,17 51,17 47,20 48.5,25 44,22 39.5,25 41,20 37,17 42,17' fill='%23d49b2b'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Tuyết rơi nhẹ nhàng */
+.snow-layer{
+  pointer-events:none;
+  position:fixed;
+  inset:0;
+  z-index:0;
+  opacity:var(--snow-opacity);
+  background-image:
+    radial-gradient(2.2px 2.2px at 12% 18%, currentColor 50%, transparent 55%),
+    radial-gradient(2.8px 2.8px at 28% 64%, currentColor 50%, transparent 55%),
+    radial-gradient(2px 2px at 46% 32%, currentColor 50%, transparent 55%),
+    radial-gradient(2.6px 2.6px at 68% 78%, currentColor 50%, transparent 55%),
+    radial-gradient(2.2px 2.2px at 82% 24%, currentColor 50%, transparent 55%),
+    radial-gradient(2px 2px at 91% 56%, currentColor 50%, transparent 55%);
+  background-size:380px 380px;
+  animation:snowDrift 26s linear infinite;
+}
+
+@keyframes snowDrift{
+  0%{background-position:0 0, 0 0, 0 0, 0 0, 0 0, 0 0}
+  100%{background-position:0 380px, 24px 380px, -18px 380px, 16px 380px, -12px 380px, 10px 380px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .snow-layer{animation:none}
+}
+
+main{
+  position:relative;
+  z-index:1;
+  max-width:740px;
+  margin:0 auto;
+  padding:22px 16px 64px;
+}
+
+.hero{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:18px 20px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:4px;
+  background:linear-gradient(90deg, var(--crimson), var(--gold), var(--pine));
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:14px;
+  align-items:center;
+}
+
+@media (max-width:520px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-mascot{display:none}
+}
+
+.hero-mascot{
+  width:92px;
+  height:92px;
+  border-radius:16px;
+  background:var(--panel-2);
+  border:1px dashed var(--line);
+  display:grid;
+  place-items:center;
+  padding:6px;
+}
+
+.hero-top{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+
+.badge-xmas{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  padding:4px 10px;
+  border-radius:999px;
+  background:var(--crimson-soft);
+  color:var(--crimson);
+  border:1px solid color-mix(in srgb, var(--crimson) 25%, transparent);
+}
+
+.progress-pill{
+  font-size:.8rem;
+  font-weight:700;
+  color:var(--pine);
+  background:var(--pine-soft);
+  border:1px solid color-mix(in srgb, var(--pine) 25%, transparent);
+  padding:4px 10px;
+  border-radius:999px;
+  font-variant-numeric:tabular-nums;
+}
+
+h1{
+  font-size:clamp(1.38rem, 3.6vw, 1.72rem);
+  line-height:1.25;
+  margin:10px 0 4px;
+  letter-spacing:-.015em;
+}
+
+.sub{
+  color:var(--mute);
+  margin:0;
+  font-size:.92rem;
+}
+
+.toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:14px;
+}
+
+.btn-ghost{
+  appearance:none;
+  border:1px solid var(--line);
+  background:var(--panel-2);
+  color:var(--ink);
+  font:600 .82rem/1 inherit;
+  padding:8px 12px;
+  border-radius:999px;
+  cursor:pointer;
+  transition:border-color .15s ease, background .15s ease, transform .12s ease;
+}
+
+.btn-ghost:hover{
+  border-color:var(--pine);
+  background:var(--pine-soft);
+}
+
+.btn-ghost:active{transform:scale(.98)}
+
+/* Pomodoro Timer Card */
+.timer-card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:15px 18px;
+  box-shadow:var(--shadow);
+  margin-bottom:20px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+
+.timer-info{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.timer-clock{
+  font-size:2rem;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:-.02em;
+  color:var(--pine);
+  background:var(--pine-soft);
+  border:1px solid color-mix(in srgb, var(--pine) 25%, transparent);
+  padding:6px 14px;
+  border-radius:12px;
+  min-width:118px;
+  text-align:center;
+}
+
+.timer-meta b{
+  display:block;
+  font-size:.95rem;
+}
+
+.timer-meta span{
+  display:block;
+  font-size:.82rem;
+  color:var(--mute);
+}
+
+.timer-controls{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+
+.btn-preset{
+  appearance:none;
+  border:1px solid var(--line);
+  background:var(--panel-2);
+  color:var(--ink);
+  font:600 .8rem/1 inherit;
+  padding:8px 10px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.btn-preset.active{
+  border-color:var(--gold);
+  background:var(--gold-soft);
+  color:var(--gold);
+}
+
+.btn-primary{
+  appearance:none;
+  border:1px solid var(--crimson);
+  background:var(--crimson);
+  color:#fff;
+  font:700 .82rem/1 inherit;
+  padding:8px 14px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.btn-primary:hover{filter:brightness(1.06)}
+
+/* Danh sách môn thi */
+.exams{
+  margin:0 0 22px;
+  padding:0;
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:12px;
+}
+
+@media (max-width:560px){
+  .exams{grid-template-columns:1fr}
+}
+
+.exams li{
+  display:grid;
+  grid-template-columns:76px 1fr;
+  gap:12px;
+  align-items:center;
+  padding:13px 14px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  transition:transform .16s ease, border-color .16s ease;
+}
+
+.exams li:hover{
+  transform:translateY(-2px);
+  border-color:color-mix(in srgb, var(--pine) 45%, var(--line));
+}
+
+.n{
+  font-size:1.95rem;
+  font-weight:800;
+  line-height:1;
+  text-align:center;
+  color:var(--crimson);
+  background:var(--crimson-soft);
+  border:1px solid color-mix(in srgb, var(--crimson) 22%, transparent);
+  border-radius:12px;
+  padding:9px 6px;
+  font-variant-numeric:tabular-nums;
+}
+
+.n small{
+  display:block;
+  font-size:.7rem;
+  font-weight:600;
+  color:var(--mute);
+  margin-top:3px;
+}
+
+.exams b{
+  display:block;
+  font-size:.98rem;
+  line-height:1.3;
+  margin-bottom:3px;
+}
+
+.exams span{
+  display:block;
+  color:var(--mute);
+  font-size:.86rem;
+  line-height:1.4;
+}
+
+/* Accordion */
+details{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  margin:0 0 11px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  transition:border-color .18s ease;
+}
+
+details[open]{
+  border-color:color-mix(in srgb, var(--pine) 48%, var(--line));
+}
+
+summary{
+  cursor:pointer;
+  padding:14px 16px;
+  font-weight:700;
+  font-size:.98rem;
+  list-style:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  user-select:none;
+  transition:background .15s ease;
+}
+
+summary:hover{
+  background:var(--panel-2);
+}
+
+summary::-webkit-details-marker{display:none}
+
+summary::before{
+  content:"❄";
+  color:var(--pine);
+  font-size:.9rem;
+  flex:0 0 auto;
+}
+
+summary span.sum-label{
+  flex:1;
+}
+
+summary::after{
+  content:"+";
+  color:var(--crimson);
+  background:var(--crimson-soft);
+  width:24px;
+  height:24px;
+  border-radius:999px;
+  display:grid;
+  place-items:center;
+  font-weight:700;
+  font-size:1rem;
+  line-height:1;
+  flex:0 0 auto;
+}
+
+details[open] summary::after{
+  content:"–";
+  color:var(--pine);
+  background:var(--pine-soft);
+}
+
+.body{
+  padding:2px 16px 16px;
+  border-top:1px dashed var(--line);
+}
+
+.body p{margin:10px 0}
+ul{margin:8px 0;padding-left:20px}
+li{margin:5px 0}
+
+.row{
+  display:grid;
+  grid-template-columns:112px 1fr;
+  gap:12px;
+  padding:8px 0;
+  border-top:1px dashed var(--line);
+  align-items:baseline;
+}
+
+.row:first-child{border-top:0}
+
+.t{
+  font-weight:700;
+  color:var(--pine);
+  background:var(--pine-soft);
+  padding:2px 8px;
+  border-radius:8px;
+  font-size:.86rem;
+  text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+
+.day{
+  margin:14px 0 4px;
+  font-weight:700;
+  color:var(--crimson);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+
+.day i{
+  font-style:normal;
+  color:var(--mute);
+  font-weight:600;
+  font-size:.84rem;
+  background:var(--panel-2);
+  border:1px solid var(--line);
+  padding:1px 8px;
+  border-radius:999px;
+}
+
+/* Interactive Checklist for Week 1 */
+.task-list{
+  list-style:none;
+  padding-left:0;
+  margin:6px 0 10px;
+}
+
+.task-item{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:6px 8px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:background .15s ease;
+}
+
+.task-item:hover{
+  background:var(--panel-2);
+}
+
+.task-item input[type="checkbox"]{
+  appearance:none;
+  width:18px;
+  height:18px;
+  margin-top:3px;
+  border:2px solid var(--pine);
+  border-radius:6px;
+  flex:0 0 auto;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  background:var(--panel);
+}
+
+.task-item input[type="checkbox"]:checked{
+  background:var(--pine);
+}
+
+.task-item input[type="checkbox"]:checked::after{
+  content:"✓";
+  color:#fff;
+  font-size:.75rem;
+  font-weight:800;
+}
+
+.task-item.done span{
+  text-decoration:line-through;
+  color:var(--mute);
+}
+
+.note{
+  background:var(--gold-soft);
+  border-left:3.5px solid var(--gold);
+  border-radius:10px;
+  padding:11px 13px;
+  margin:12px 0;
+  font-size:.93rem;
+}
+
+.warn{color:var(--crimson);font-weight:700}
+
+.footer-card{
+  margin-top:26px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  text-align:center;
+  color:var(--mute);
+  font-size:.88rem;
+  box-shadow:var(--shadow);
+}
+
+@media (max-width:420px){
+  .row{grid-template-columns:1fr;gap:4px}
+  .t{justify-self:start}
+}
+</style>
+</head>
+<body>
+<div class="garland" aria-hidden="true"></div>
+<div class="cute-doodle-bg" aria-hidden="true"></div>
+<div class="snow-layer" aria-hidden="true"></div>
+
+<main>
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-top">
+          <span class="badge-xmas">🎄 Winter Study Roadmap · Tháng 1/2027</span>
+          <span class="progress-pill" id="weekProgress">Tuần 1: 0/12 mục xong</span>
+        </div>
+        <h1>Kế hoạch ôn thi tháng 1/2027</h1>
+        <p class="sub">Cập nhật 20/12/2026 · Chạm vào từng mục để mở hoặc đánh dấu tiến độ.</p>
+        <div class="toolbar">
+          <button type="button" class="btn-ghost" id="expandAll">Mở tất cả</button>
+          <button type="button" class="btn-ghost" id="collapseAll">Thu gọn tất cả</button>
+          <button type="button" class="btn-ghost" id="resetChecks">Đặt lại dấu tick Tuần 1</button>
+        </div>
+      </div>
+
+      <!-- Hình minh họa tuần lộc đội mũ Noel đọc sách cực cute -->
+      <div class="hero-mascot" aria-hidden="true" title="Chúc bạn ôn thi thật tốt!">
+        <svg width="78" height="78" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 30 C25 22, 20 16, 22 10 M25 20 L18 18 M28 24 L33 17" stroke="#8c5832" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M64 30 C71 22, 76 16, 74 10 M71 20 L78 18 M68 24 L63 17" stroke="#8c5832" stroke-width="3.5" stroke-linecap="round"/>
+          <ellipse cx="24" cy="36" rx="7" ry="4.5" transform="rotate(-25 24 36)" fill="#b87a4b"/>
+          <ellipse cx="72" cy="36" rx="7" ry="4.5" transform="rotate(25 72 36)" fill="#b87a4b"/>
+          <circle cx="48" cy="46" r="22" fill="#c98b5b"/>
+          <ellipse cx="48" cy="53" rx="13" ry="10" fill="#f3d6bc"/>
+          <path d="M32 30 C35 14, 58 12, 65 28 Z" fill="#b92630"/>
+          <path d="M62 21 C70 22, 74 28, 72 33" stroke="#b92630" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="73" cy="34" r="5" fill="#ffffff"/>
+          <rect x="29" y="27" width="38" height="7" rx="3.5" fill="#ffffff"/>
+          <circle cx="40" cy="43" r="2.6" fill="#1b2420"/>
+          <circle cx="56" cy="43" r="2.6" fill="#1b2420"/>
+          <circle cx="40.8" cy="42.2" r="0.9" fill="#ffffff"/>
+          <circle cx="56.8" cy="42.2" r="0.9" fill="#ffffff"/>
+          <ellipse cx="34" cy="49" rx="3.5" ry="2" fill="#f28b82" opacity="0.7"/>
+          <ellipse cx="62" cy="49" rx="3.5" ry="2" fill="#f28b82" opacity="0.7"/>
+          <circle cx="48" cy="50" r="4.2" fill="#d92b3a"/>
+          <circle cx="46.7" cy="48.8" r="1.2" fill="#ffffff" opacity="0.85"/>
+          <path d="M44 56 Q48 59.5 52 56" stroke="#5c3820" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 72 L48 76 L72 72 L72 86 L48 90 L24 86 Z" fill="#166543"/>
+          <path d="M26 70 L48 74 L70 70 L70 83 L48 87 L26 83 Z" fill="#fffdf9"/>
+          <line x1="48" y1="74" x2="48" y2="87" stroke="#d49b2b" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <section class="timer-card" aria-label="Đồng hồ bấm giờ phiên học">
+    <div class="timer-info">
+      <div class="timer-clock" id="timerDisplay">80:00</div>
+      <div class="timer-meta">
+        <b id="timerLabel">Khối học ngày đi học (80 phút)</b>
+        <span>Chọn mốc thời gian phù hợp với nhịp ngày</span>
+      </div>
+    </div>
+    <div class="timer-controls">
+      <button type="button" class="btn-preset active" data-mins="80" data-name="Khối học ngày đi học (80 phút)">80p</button>
+      <button type="button" class="btn-preset" data-mins="90" data-name="Khối học ngày nghỉ (90 phút)">90p</button>
+      <button type="button" class="btn-preset" data-mins="20" data-name="Ngủ ngắn ngày đi học (20 phút)">20p</button>
+      <button type="button" class="btn-preset" data-mins="25" data-name="Ngủ trưa ngày nghỉ (25 phút)">25p</button>
+      <button type="button" class="btn-primary" id="timerToggle">Bắt đầu</button>
+      <button type="button" class="btn-ghost" id="timerReset">Đặt lại</button>
+    </div>
+  </section>
+
+  <ul class="exams" id="exams">
+    <li data-d="2027-01-11"><div class="n">30<small>ngày</small></div><div><b>Nguyên lý máy: 11/1</b><span>Trắc nghiệm. Yếu thứ 2.</span></div></li>
+    <li data-d="2027-01-13"><div class="n">32<small>ngày</small></div><div><b>Vật liệu học: 13/1</b><span>Trắc nghiệm. Yếu nhất, thầy chưa gửi tài liệu.</span></div></li>
+    <li data-d="2027-01-19"><div class="n">38<small>ngày</small></div><div><b>Sức bền vật liệu: 19/1</b><span>Tự luận. Yếu thứ 3.</span></div></li>
+    <li data-d="2027-01-23"><div class="n">42<small>ngày</small></div><div><b>Kinh tế chính trị Mác-Lênin: 23/1</b><span>Tự luận, chủ yếu học thuộc.</span></div></li>
+  </ul>
+
+  <details open><summary><span class="sum-label">Ngày đi học (thứ 2, 3, 6)</span></summary><div class="body">
+    <p>Sáng ở lớp, về đến nhà lúc 14h. Việc học chính nằm sau giấc ngủ ngắn. Thể dục cuối chiều, đọc sách buổi tối.</p>
+    <div class="row"><span class="t">Sáng</span><span>Đi học. Giờ dậy tùy giờ lớp nhưng cố định mỗi ngày. Lớp sớm thì ngủ sớm hơn.</span></div>
+    <div class="row"><span class="t">14h–14h30</span><span>Về đến nhà, ăn trưa (nếu chưa ăn), nghỉ. Đừng nằm ngay sau khi ăn.</span></div>
+    <div class="row"><span class="t">14h30–14h50</span><span>Ngủ 20 phút. Báo thức 14h50 và dự phòng 15h05, điện thoại để trên bàn. Không ngủ muộn quá 15h để khỏi ảnh hưởng giấc ngủ đêm.</span></div>
+    <div class="row"><span class="t">14h50–15h10</span><span>Uống nước, ra chỗ có ánh sáng.</span></div>
+    <div class="row"><span class="t">15h10–16h30</span><span>Khối học chính, 80 phút (xem lịch từng ngày).</span></div>
+    <div class="row"><span class="t">16h30–16h50</span><span>Thể dục 15–20 phút.</span></div>
+    <div class="row"><span class="t">17h</span><span>Nấu cơm. Tối là giờ nghỉ thật sự, không ôn.</span></div>
+    <div class="row"><span class="t">21h45–22h</span><span>Đọc sách 15 phút, thay cho lướt điện thoại.</span></div>
+    <div class="row"><span class="t">23h30</span><span>Điện thoại ra xa giường. 0h ngủ.</span></div>
+    <div class="note">Nếu hôm nào không buồn ngủ thì bỏ giấc ngủ ngắn, nghỉ 20 phút rồi vào khối học sớm hơn.</div>
+  </div></details>
+
+  <details open><summary><span class="sum-label">Ngày nghỉ (thứ 4, 5, 7, chủ nhật)</span></summary><div class="body">
+    <p>Thể dục buổi sáng, đọc sách ngay sau giấc ngủ trưa. Có hai khối học.</p>
+    <div class="row"><span class="t">7h30</span><span>Dậy, uống nước, mở rèm. Cố định cả cuối tuần.</span></div>
+    <div class="row"><span class="t">7h40–8h</span><span>Thể dục 15–20 phút, giúp tỉnh hẳn.</span></div>
+    <div class="row"><span class="t">8h10–9h40</span><span>Khối học sáng. Tắt thông báo điện thoại.</span></div>
+    <div class="row"><span class="t">10h–12h</span><span>Nấu cơm, ăn cơm. Sau ăn đi lại, đừng nằm ngay.</span></div>
+    <div class="row"><span class="t">12h30–12h55</span><span>Ngủ trưa 25 phút, điện thoại để trên bàn.</span></div>
+    <div class="row"><span class="t">13h–13h30</span><span>Uống nước, ra chỗ có ánh sáng.</span></div>
+    <div class="row"><span class="t">13h30–13h45</span><span>Đọc sách 15 phút, việc nhẹ sau khi dậy.</span></div>
+    <div class="row"><span class="t">14h–15h30</span><span>Khối học chiều.</span></div>
+    <div class="row"><span class="t">15h30–17h</span><span>Thời gian đệm: nghỉ không áy náy, hoặc học thêm nếu còn sức.</span></div>
+    <div class="row"><span class="t">17h</span><span>Nấu cơm. Tối nghỉ thật sự.</span></div>
+    <div class="row"><span class="t">23h30</span><span>Điện thoại ra xa giường. 0h ngủ.</span></div>
+    <div class="note">Chủ nhật: bỏ hai khối học, chỉ giữ 19h–19h45 chuẩn bị NLM cho thứ 2.</div>
+  </div></details>
+
+  <details><summary><span class="sum-label">Ngủ trưa mà không ngủ quên</span></summary><div class="body">
+    <p>Nguyên nhân gần như chắc chắn: điện thoại ở cạnh giường, tay tự bấm tắt báo thức khi còn mơ màng. Đêm ngủ 0h–9h là đủ, nên không phải thiếu ngủ.</p>
+    <ul>
+      <li><b>20–25 phút</b>, tối đa 30. Quá 30 phút là vào giấc sâu và dậy sẽ choáng.</li>
+      <li><b>Hai báo thức:</b> ngày nghỉ 12h55 và dự phòng 13h10. Ngày đi học 14h50 và dự phòng 15h05. Không đặt nhiều cái sát nhau, vì sẽ tập cho tay quen tắt (<i>alarm fatigue</i>).</li>
+      <li><b>Để điện thoại trên bàn học</b>, cách giường ít nhất 3 bước chân. Phải đứng dậy mới tắt được.</li>
+      <li><b>Tắt xong làm ngay:</b> uống một cốc nước, ra chỗ sáng. Không quay lại giường.</li>
+      <li>Nằm ghế hoặc nằm tạm, không chui chăn.</li>
+    </ul>
+    <div class="note">Nếu vẫn tắt rồi nằm lại sau 3 ngày: dùng app báo thức bắt buộc làm việc nhỏ mới tắt được (quét mã hoặc giải phép tính).</div>
+  </div></details>
+
+  <details><summary><span class="sum-label">Bốn giai đoạn</span></summary><div class="body">
+    <div class="day">14/12 – 27/12 <i>Nền tảng</i></div>
+    <p>Lấp chỗ hổng. Vật liệu học và NLM nhiều buổi nhất. Các mục đã làm thuyết trình (thép, nhôm, đồng, compozit) coi như đã đọc kỹ một lần, ưu tiên các chương còn lại.</p>
+    <div class="day">28/12 – 10/1 <i>Luyện đề NLM và Vật liệu học</i></div>
+    <p>Làm ngân hàng đề NLM và bộ câu hỏi Vật liệu học có bấm giờ, ghi lại câu sai. SBVL giữ 2 buổi mỗi tuần. KTCT bắt đầu đọc <b>20 phút mỗi ngày</b>.</p>
+    <div class="day">11/1 – 18/1 <i>Chuyển sang SBVL</i></div>
+    <p>11/1 thi NLM, chiều nghỉ. 12/1 ôn nhanh Vật liệu học. 13/1 thi. Sau đó dồn cho SBVL: tập viết bài trọn vẹn, có bấm giờ.</p>
+    <div class="day">19/1 – 22/1 <i>KTCT</i></div>
+    <p>Dồn KTCT. Học thuộc mà để bốn ngày cuối là rủi ro, nên 20 phút mỗi ngày từ 28/12 là bắt buộc.</p>
+  </div></details>
+
+  <details><summary><span class="sum-label">Nhịp tuần (tóm tắt đến ngày thi)</span></summary><div class="body">
+    <p>Ngày đi học: thứ 2, 3, 6. Ngày nghỉ: thứ 4, 5, 7, chủ nhật. Từ 28/12, mỗi tối thêm 19h–19h20 KTCT. Chi tiết từng ngày xem ở các mục Tuần 2 đến Tuần 6.</p>
+    <div class="day">Tuần 2–4 <i>21/12 – 10/1, nhịp chuẩn</i></div>
+    <div class="row"><span class="t">Thứ 2</span><span>Sáng lớp NLM. Chiều NLM: làm lại bài lên bảng, ngân hàng đề có bấm giờ.</span></div>
+    <div class="row"><span class="t">Thứ 3</span><span>Sáng lớp SBVL. Chiều SBVL: làm lại bài vừa học, thêm 1 bài bấm giờ.</span></div>
+    <div class="row"><span class="t">Thứ 4</span><span>Sáng Vật liệu học (bộ câu hỏi tự soạn). Chiều NLM (tuần 4: đề giả lập).</span></div>
+    <div class="row"><span class="t">Thứ 5</span><span>Sáng SBVL 2 bài tự luận. Chiều Vật liệu học: làm lại câu sai.</span></div>
+    <div class="row"><span class="t">Thứ 6</span><span>Sáng lớp Vật liệu học và KTCT. Chiều ôn câu sai Vật liệu học và NLM (tuần 2–3 có thêm KTCT ghi ý chính).</span></div>
+    <div class="row"><span class="t">Thứ 7</span><span>Sáng NLM: câu ✗ hoặc đề giả lập. Chiều Vật liệu học: mini-test bấm giờ.</span></div>
+    <div class="row"><span class="t">Chủ nhật</span><span>Nghỉ, trừ 19h–19h45 NLM chuẩn bị cho thứ 2 (tuần 4: xem lại câu sai).</span></div>
+    <div class="day">Tuần 5 <i>11/1 – 17/1, thi rồi chuyển sang SBVL</i></div>
+    <div class="row"><span class="t">11/1</span><span>Thi NLM. Chiều nghỉ.</span></div>
+    <div class="row"><span class="t">12/1</span><span>Ôn nhanh Vật liệu học: chỉ xem câu sai và ghi chú.</span></div>
+    <div class="row"><span class="t">13/1</span><span>Thi Vật liệu học. Chiều nghỉ.</span></div>
+    <div class="row"><span class="t">14–17/1</span><span>Dồn SBVL: tổng hợp dạng bài, đề bấm giờ, đề giả lập đủ thời lượng, chữa bài sai.</span></div>
+    <div class="day">Tuần 6 <i>18/1 – 23/1, thi SBVL rồi dồn KTCT</i></div>
+    <div class="row"><span class="t">18/1</span><span>Ôn nhẹ SBVL (bài sai, công thức). Tối bắt đầu KTCT flashcard.</span></div>
+    <div class="row"><span class="t">19/1</span><span>Thi SBVL. Chiều nghỉ, tối KTCT nhẹ.</span></div>
+    <div class="row"><span class="t">20–22/1</span><span>KTCT: flashcard, tự viết lại ý chính, luyện viết trả lời tự luận bấm giờ. 22/1 chuẩn bị đồ thi, ngủ sớm.</span></div>
+    <div class="row"><span class="t">23/1</span><span>Thi KTCT. Xong kỳ thi.</span></div>
+  </div></details>
+
+  <details><summary><span class="sum-label">Tuần 1: 13/12 – 20/12 (Có đánh dấu hoàn thành)</span></summary><div class="body">
+    <p>Tuần nhẹ có chủ đích: mục tiêu là vào nhịp, chưa phải cày. Ngày đi học thêm thể dục 16h30–16h50 và đọc sách 21h45–22h. Khối học ngày đi học là 15h10–16h30. Ngày nghỉ thêm thể dục 7h40 và đọc sách 13h30.</p>
+
+    <div class="day">Chủ nhật 13/12 <i>ngày nghỉ</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-1"><span>19h–19h45 NLM: giải 2–3 bài từ buổi học trước, nói thành tiếng từng bước.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 2 14/12 <i>ngày đi học, sáng lớp NLM</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-2"><span>15h10–16h30 NLM: làm lại bài thầy gọi lên bảng và bài chưa hiểu.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 3 15/12 <i>ngày đi học, sáng lớp SBVL</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-3"><span>15h10–16h30 SBVL: làm lại bài vừa học, không nhìn lời giải.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 4 16/12 <i>ngày nghỉ</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-4"><span>8h10–9h40 Vật liệu học: hỏi phạm vi thi, rồi soạn câu hỏi cho 1 mục đã đọc kỹ (4.3 hoặc 4.5), tự trả lời không nhìn sách.</span></label></li>
+      <li><label class="task-item"><input type="checkbox" data-task="w1-5"><span>14h–15h30 NLM: bài tập, ưu tiên dạng hay gặp.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 5 17/12 <i>ngày nghỉ</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-6"><span>8h10–9h40 SBVL: 2 bài tự luận làm từ đầu đến cuối.</span></label></li>
+      <li><label class="task-item"><input type="checkbox" data-task="w1-7"><span>14h–15h30 Vật liệu học: trả lời lại bộ câu hỏi soạn hôm thứ 4, đánh dấu câu sai.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 6 18/12 <i>ngày đi học, sáng lớp Vật liệu học và KTCT</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-8"><span>15h10–15h50 KTCT: viết lại ý chính buổi học bằng lời của mình.</span></label></li>
+      <li><label class="task-item"><input type="checkbox" data-task="w1-9"><span>15h50–16h30 Vật liệu học: ôn nhanh.</span></label></li>
+    </ul>
+
+    <div class="day">Thứ 7 19/12 <i>ngày nghỉ</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-10"><span>8h10–9h40 NLM bài tập.</span></label></li>
+      <li><label class="task-item"><input type="checkbox" data-task="w1-11"><span>14h–15h30 Vật liệu học: tự trả lời bộ câu hỏi đã soạn, có bấm giờ.</span></label></li>
+    </ul>
+
+    <div class="day">Chủ nhật 20/12 <i>ngày nghỉ</i></div>
+    <ul class="task-list">
+      <li><label class="task-item"><input type="checkbox" data-task="w1-12"><span>Nghỉ, trừ 19h–19h45 NLM chuẩn bị cho thứ 2.</span></label></li>
+    </ul>
+  </div></details>
+
+  <details open><summary><span class="sum-label">Tuần 2: 21/12 – 27/12</span></summary><div class="body">
+    <p>Vẫn là giai đoạn nền tảng. Cuối tuần ghi lại làm được mấy câu mỗi buổi để chỉnh tốc độ thật. Mục tiêu: xong bộ câu hỏi Vật liệu học cho các mục đã đọc kỹ.</p>
+
+    <div class="day">Thứ 2 21/12 <i>ngày đi học, sáng lớp NLM</i></div>
+    <ul>
+      <li>15h10–16h30 NLM: làm lại bài thầy gọi lên bảng, rồi Nấc 1 với 10 câu ngân hàng đề (5 phút mỗi câu).</li>
+    </ul>
+
+    <div class="day">Thứ 3 22/12 <i>ngày đi học, sáng lớp SBVL</i></div>
+    <ul>
+      <li>15h10–16h30 SBVL: làm lại bài vừa học không nhìn lời giải, rồi 1 bài tự luận mới.</li>
+    </ul>
+
+    <div class="day">Thứ 4 23/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 Vật liệu học: soạn câu hỏi cho 1 mục mới (4.6 hoặc 8.4, hoặc chương theo phạm vi thi nếu đã biết), tự trả lời không nhìn sách.</li>
+      <li>14h–15h30 NLM: ngân hàng đề, Nấc 1 khoảng 15 câu rồi Nấc 2 cho câu ✗.</li>
+    </ul>
+
+    <div class="day">Thứ 5 24/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 SBVL: 2 bài tự luận từ đầu đến cuối.</li>
+      <li>14h–15h30 Vật liệu học: trả lời lại bộ câu hỏi đã soạn, đánh dấu câu sai.</li>
+    </ul>
+
+    <div class="day">Thứ 6 25/12 <i>ngày đi học, sáng lớp Vật liệu học và KTCT</i></div>
+    <ul>
+      <li>15h10–15h50 KTCT: viết lại ý chính buổi học bằng lời của mình.</li>
+      <li>15h50–16h30 Vật liệu học: làm lại các câu sai của tuần.</li>
+    </ul>
+
+    <div class="day">Thứ 7 26/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 NLM: làm lại các câu ✗ trong tuần.</li>
+      <li>14h–15h30 Vật liệu học: tự kiểm tra bộ câu hỏi, bấm giờ.</li>
+    </ul>
+
+    <div class="day">Chủ nhật 27/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>Nghỉ, trừ 19h–19h45 NLM chuẩn bị cho thứ 2.</li>
+    </ul>
+  </div></details>
+
+  <details><summary><span class="sum-label">Tuần 3: 28/12 – 3/1</span></summary><div class="body">
+    <p>Chuyển sang luyện đề có bấm giờ. Từ tuần này thêm mỗi tối 19h–19h20 KTCT (flashcard hoặc tự viết lại ý chính). Thứ 6 ngày 1/1 là lễ, lịch lớp có thể khác.</p>
+
+    <div class="day">Thứ 2 28/12 <i>ngày đi học, sáng lớp NLM</i></div>
+    <ul>
+      <li>15h10–16h30 NLM: mini-test 20 câu ngân hàng đề trong 40 phút, câu sai vào danh sách.</li>
+    </ul>
+
+    <div class="day">Thứ 3 29/12 <i>ngày đi học, sáng lớp SBVL</i></div>
+    <ul>
+      <li>15h10–16h30 SBVL: 1 bài bấm giờ (tối đa 25 phút), rồi đối chiếu lời giải.</li>
+    </ul>
+
+    <div class="day">Thứ 4 30/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 Vật liệu học: soạn câu hỏi cho mục tiếp theo và tự trả lời.</li>
+      <li>14h–15h30 NLM: chương tiếp theo của ngân hàng đề.</li>
+    </ul>
+
+    <div class="day">Thứ 5 31/12 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 SBVL: 2 bài tự luận.</li>
+      <li>14h–15h30 Vật liệu học: làm lại câu sai (cách 3 ngày so với lần trước).</li>
+    </ul>
+
+    <div class="day">Thứ 6 1/1 <i>lễ dương lịch</i></div>
+    <ul>
+      <li>Nếu lớp học: 15h10–15h50 KTCT, 15h50–16h30 Vật liệu học.</li>
+      <li>Nếu lớp nghỉ: dùng khung ngày nghỉ, sáng Vật liệu học, chiều NLM câu sai.</li>
+    </ul>
+
+    <div class="day">Thứ 7 2/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 NLM: Nấc 2 cho các câu ✗.</li>
+      <li>14h–15h30 Vật liệu học: mini-test 20 câu bấm giờ.</li>
+    </ul>
+
+    <div class="day">Chủ nhật 3/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>Nghỉ, trừ 19h–19h45 NLM chuẩn bị cho thứ 2.</li>
+    </ul>
+  </div></details>
+
+  <details><summary><span class="sum-label">Tuần 4: 4/1 – 10/1</span></summary><div class="body">
+    <p>Nước rút cho NLM (11/1) và Vật liệu học (13/1). Làm đề giả lập đúng thời lượng thi (hỏi thầy hoặc xem lịch thi trên app). Ngày 7/1 lịch app của bạn ghi 2 ca học, hãy kiểm tra lại.</p>
+
+    <div class="day">Thứ 2 4/1 <i>ngày đi học, sáng lớp NLM</i></div>
+    <ul>
+      <li>15h10–16h30 NLM: mini-test 30 câu bấm giờ, chữa câu sai.</li>
+    </ul>
+
+    <div class="day">Thứ 3 5/1 <i>ngày đi học, sáng lớp SBVL</i></div>
+    <ul>
+      <li>15h10–16h30 SBVL: 1 bài bấm giờ và các dạng hay sai.</li>
+    </ul>
+
+    <div class="day">Thứ 4 6/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 Vật liệu học: gom toàn bộ câu sai từ đầu, làm lại.</li>
+      <li>14h–15h30 NLM: đề giả lập 1 bộ, bấm giờ, rồi chữa.</li>
+    </ul>
+
+    <div class="day">Thứ 5 7/1 <i>kiểm tra lịch</i></div>
+    <ul>
+      <li>Nếu có lớp: 15h10–16h30 SBVL 1 bài.</li>
+      <li>Nếu trống: 8h10–9h40 SBVL 2 bài, 14h–15h30 Vật liệu học mini-test.</li>
+    </ul>
+
+    <div class="day">Thứ 6 8/1 <i>ngày đi học, sáng lớp Vật liệu học và KTCT</i></div>
+    <ul>
+      <li>15h10–15h50 Vật liệu học: câu sai.</li>
+      <li>15h50–16h30 NLM: câu sai.</li>
+    </ul>
+
+    <div class="day">Thứ 7 9/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 NLM: đề giả lập lần 2, rồi chữa.</li>
+      <li>14h–15h30 Vật liệu học: tự kiểm tra toàn phạm vi lần cuối.</li>
+    </ul>
+
+    <div class="day">Chủ nhật 10/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>Nghỉ. 19h–19h45 xem lại danh sách câu sai NLM, không học nội dung mới.</li>
+      <li>Chuẩn bị đồ thi (thẻ, bút, giấy tờ) và ngủ trước 23h30.</li>
+    </ul>
+  </div></details>
+
+  <details><summary><span class="sum-label">Tuần 5: 11/1 – 17/1</span></summary><div class="body">
+    <p>Hai kỳ thi đầu tuần, sau đó chuyển hẳn sang SBVL. Giờ thi hãy xem trên lịch thi của app.</p>
+
+    <div class="day">Thứ 2 11/1 <i>THI NLM</i></div>
+    <ul>
+      <li>Sáng đọc lướt danh sách câu sai 20 phút, không học nội dung mới. Sau thi nghỉ hẳn, tối ngủ đủ.</li>
+    </ul>
+
+    <div class="day">Thứ 3 12/1 <i>ngày nghỉ, ôn nhanh</i></div>
+    <ul>
+      <li>Vật liệu học: chỉ xem lại danh sách câu sai và ghi chú, không học nội dung mới. Ngủ trước 23h30.</li>
+    </ul>
+
+    <div class="day">Thứ 4 13/1 <i>THI Vật liệu học</i></div>
+    <ul>
+      <li>Sau thi nghỉ chiều, tối thư giãn.</li>
+    </ul>
+
+    <div class="day">Thứ 5 14/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 SBVL: tổng hợp dạng bài và công thức.</li>
+      <li>14h–15h30 SBVL: 1 bài tự luận bấm giờ.</li>
+    </ul>
+
+    <div class="day">Thứ 6 15/1 <i>SBVL</i></div>
+    <ul>
+      <li>Sáng 8h10–9h40 làm đề bấm giờ, chiều 14h–15h30 chữa và làm lại câu sai. Nếu có lớp thì chỉ khối 15h10–16h30.</li>
+    </ul>
+
+    <div class="day">Thứ 7 16/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 SBVL: đề giả lập đủ thời lượng thi.</li>
+      <li>14h–15h30 chữa đề và làm lại bài sai.</li>
+    </ul>
+
+    <div class="day">Chủ nhật 17/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>Nghỉ nhẹ. 19h–19h45 xem lại bài sai SBVL. Ngủ trước 23h30.</li>
+    </ul>
+  </div></details>
+
+  <details><summary><span class="sum-label">Tuần 6: 18/1 – 23/1</span></summary><div class="body">
+    <p>Thi SBVL (19/1) rồi dồn KTCT (23/1). KTCT là học thuộc nên cần nhắc lại nhiều lần.</p>
+
+    <div class="day">Thứ 2 18/1 <i>ôn nhẹ SBVL</i></div>
+    <ul>
+      <li>Sáng hoặc 15h10–16h30: chỉ xem lại bài sai và công thức, không làm bài mới. Tối 19h–19h45 bắt đầu KTCT flashcard.</li>
+    </ul>
+
+    <div class="day">Thứ 3 19/1 <i>THI SBVL</i></div>
+    <ul>
+      <li>Sau thi nghỉ chiều. Tối 19h–19h45 KTCT nhẹ.</li>
+    </ul>
+
+    <div class="day">Thứ 4 20/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 KTCT: flashcard toàn bộ nội dung.</li>
+      <li>14h–15h30 KTCT: tự viết lại ý chính từ trí nhớ.</li>
+    </ul>
+
+    <div class="day">Thứ 5 21/1 <i>ngày nghỉ</i></div>
+    <ul>
+      <li>8h10–9h40 KTCT: viết câu trả lời tự luận từ ngân hàng đề, bấm giờ.</li>
+      <li>14h–15h30 chữa và học lại chỗ còn thiếu.</li>
+    </ul>
+
+    <div class="day">Thứ 6 22/1 <i>ôn cuối</i></div>
+    <ul>
+      <li>KTCT: ôn lại phần chưa thuộc và câu sai (khung ngày nghỉ, hoặc 15h10–16h30 nếu có lớp). Chuẩn bị đồ thi, ngủ trước 23h30.</li>
+    </ul>
+
+    <div class="day">Thứ 7 23/1 <i>THI KTCT</i></div>
+    <ul>
+      <li>Sau thi là xong kỳ thi. Nghỉ ngơi thật sự.</li>
+    </ul>
+  </div></details>
+
+
+  <details><summary><span class="sum-label">Cách học từng môn</span></summary><div class="body">
+    <ul>
+      <li><b>Vật liệu học và NLM (trắc nghiệm):</b> làm câu hỏi trước, đọc lại sau (<i>active recall</i>). Câu sai ghi vào danh sách riêng, làm lại sau 3 ngày (<i>spaced repetition</i>).</li>
+      <li><b>SBVL (tự luận):</b> làm bài từ đầu, không nhìn lời giải, rồi mới đối chiếu. Mỗi tuần một lần làm trọn một đề có bấm giờ.</li>
+      <li><b>KTCT (học thuộc):</b> flashcard hoặc tự viết lại ý chính từ trí nhớ, 20 phút mỗi ngày.</li>
+      <li><b>Ngân hàng đề thi</b> (NLM, SBVL, KTCT) dùng như đề cũ: làm có bấm giờ, câu sai vào danh sách riêng.</li>
+    </ul>
+    <div class="note">Học xen kẽ nhiều môn (<i>interleaving</i>) thay vì học tuần tự từng môn. NLM và Vật liệu học thi cách nhau 2 ngày, nên không thể đợi thi xong môn này mới học môn kia.</div>
+  </div></details>
+
+  <details><summary><span class="sum-label">Làm mỗi câu theo 3 nấc</span></summary><div class="body">
+    <p>Vấn đề: kế hoạch ghi 40 câu trong 90 phút (khoảng 2 phút mỗi câu), nhưng tốc độ thật là 10–15 câu, tức 6–9 phút mỗi câu. Hãy lên kế hoạch theo thời gian, không theo số câu.</p>
+    <ul>
+      <li><b>Nấc 1 (0–5 phút):</b> tự làm, không mở tài liệu, không tra cứu. Ra thì ✓. Chưa ra thì đánh dấu ✗ và đi tiếp. ✗ nghĩa là hoãn, không phải bỏ.</li>
+      <li><b>Nấc 2 (tối đa 10 phút mỗi câu ✗):</b> xem lời giải từ <b>một nguồn duy nhất</b> (đề cương hoặc bài giải của thầy). Hiểu xong thì che lại và tự làm lại từ đầu.</li>
+      <li><b>Nấc 3 (cuối buổi):</b> chỗ vẫn chưa hiểu ghi vào danh sách hỏi thầy hoặc bạn. Đọc lý thuyết cũng dồn vào đây, theo dạng bài.</li>
+    </ul>
+    <p>Một buổi 90 phút: 60 phút Nấc 1 (hẹn giờ từng câu), 30 phút Nấc 2–3. Ước tính 15–20 câu mỗi buổi, nên 40 câu chương 2 NLM là khoảng 2–3 buổi. Đo thực tế 2–3 buổi rồi chỉnh lại.</p>
+  </div></details>
+
+  <footer class="footer-card">
+    <!-- Người tuyết nhỏ xinh cuối trang -->
+    <svg width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="24" cy="33" r="11" fill="#ffffff" stroke="#5b6962" stroke-width="2"/>
+      <circle cx="24" cy="17" r="8" fill="#ffffff" stroke="#5b6962" stroke-width="2"/>
+      <rect x="16" y="23" width="16" height="4" rx="2" fill="#b92630"/>
+      <circle cx="21" cy="15.5" r="1.2" fill="#1b2420"/>
+      <circle cx="27" cy="15.5" r="1.2" fill="#1b2420"/>
+      <polygon points="24,17 29.5,18.5 24,20" fill="#e07a22"/>
+      <rect x="18" y="6" width="12" height="5" rx="2" fill="#166543"/>
+    </svg>
+    <span>Chúc bạn giữ nhịp ôn tập đều đặn (<i>steady pace</i>) và mùa thi tháng 1 thật suôn sẻ!</span>
+  </footer>
+</main>
+
+<script>
+// 1. Đếm ngược ngày thi
+try{
+  var t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+  document.querySelectorAll('#exams li').forEach(function(li){
+    var p=li.dataset.d.split('-'),d=new Date(+p[0],p[1]-1,+p[2]);
+    var n=Math.round((d-t)/864e5),el=li.querySelector('.n');
+    if(n<0)el.innerHTML='xong<small>đã qua</small>';
+    else if(n===0)el.innerHTML='nay<small>thi hôm nay</small>';
+    else el.innerHTML=n+'<small>ngày</small>';
+  });
+}catch(e){}
+
+// 2. Mở / Thu gọn tất cả
+(function(){
+  var items=Array.from(document.querySelectorAll('main details'));
+  var openBtn=document.getElementById('expandAll');
+  var closeBtn=document.getElementById('collapseAll');
+  if(openBtn)openBtn.addEventListener('click',function(){
+    items.forEach(function(d){d.open=true;});
+  });
+  if(closeBtn)closeBtn.addEventListener('click',function(){
+    items.forEach(function(d){d.open=false;});
+  });
+})();
+
+// 3. Lưu tiến độ checklist Tuần 1 bằng localStorage
+(function(){
+  var key='exam_plan_w1_checks_v3';
+  var boxes=Array.from(document.querySelectorAll('input[data-task]'));
+  var pill=document.getElementById('weekProgress');
+  var resetBtn=document.getElementById('resetChecks');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+
+  function updateUI(){
+    var done=0;
+    boxes.forEach(function(cb){
+      var label=cb.closest('.task-item');
+      if(cb.checked){
+        done++;
+        if(label)label.classList.add('done');
+      }else{
+        if(label)label.classList.remove('done');
+      }
+    });
+    if(pill)pill.textContent='Tuần 1: '+done+'/'+boxes.length+' mục xong';
+  }
+
+  boxes.forEach(function(cb){
+    if(saved[cb.dataset.task])cb.checked=true;
+    cb.addEventListener('change',function(){
+      saved[cb.dataset.task]=cb.checked;
+      try{localStorage.setItem(key,JSON.stringify(saved));}catch(e){}
+      updateUI();
+    });
+  });
+
+  if(resetBtn)resetBtn.addEventListener('click',function(){
+    saved={};
+    try{localStorage.removeItem(key);}catch(e){}
+    boxes.forEach(function(cb){cb.checked=false;});
+    updateUI();
+  });
+
+  updateUI();
+})();
+
+// 4. Bộ đếm thời gian học / ngủ trưa
+(function(){
+  var totalSeconds=80*60;
+  var remaining=totalSeconds;
+  var timerId=null;
+  var display=document.getElementById('timerDisplay');
+  var label=document.getElementById('timerLabel');
+  var toggleBtn=document.getElementById('timerToggle');
+  var resetBtn=document.getElementById('timerReset');
+  var presets=Array.from(document.querySelectorAll('.btn-preset'));
+
+  function render(){
+    var m=Math.floor(remaining/60);
+    var s=remaining%60;
+    display.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+  }
+
+  function stop(){
+    if(timerId){clearInterval(timerId);timerId=null;}
+    toggleBtn.textContent='Bắt đầu';
+  }
+
+  presets.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      stop();
+      presets.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      totalSeconds=(+btn.dataset.mins)*60;
+      remaining=totalSeconds;
+      label.textContent=btn.dataset.name;
+      render();
+    });
+  });
+
+  toggleBtn.addEventListener('click',function(){
+    if(timerId){
+      stop();
+    }else{
+      toggleBtn.textContent='Tạm dừng';
+      timerId=setInterval(function(){
+        if(remaining>0){
+          remaining--;
+          render();
+        }else{
+          stop();
+          display.textContent='Xong!';
+        }
+      },1000);
+    }
+  });
+
+  resetBtn.addEventListener('click',function(){
+    stop();
+    remaining=totalSeconds;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
