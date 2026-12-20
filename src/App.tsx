@@ -14,6 +14,7 @@ import {
   useWrongQuestions,
 } from './hooks/usePersistentState';
 import { useTimer } from './hooks/useTimer';
+import { downloadStandaloneHtml } from './utils/exportStandaloneHtml';
 
 const VIEW_TITLES: Record<ViewId, string> = {
   overview: 'Tổng quan',
@@ -86,6 +87,13 @@ export default function App() {
         dueWrongCount={dueWrongCount}
         mobileOpen={mobileMenuOpen}
         onCloseMobile={() => setMobileMenuOpen(false)}
+        onDownloadHtml={() =>
+          downloadStandaloneHtml({
+            checks,
+            wrongQuestions: wrongQuestions.items,
+            theme,
+          })
+        }
       />
 
       <div className="flex-1 min-w-0 flex flex-col">

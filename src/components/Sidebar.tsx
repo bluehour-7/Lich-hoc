@@ -29,6 +29,7 @@ interface SidebarProps {
   dueWrongCount: number;
   mobileOpen: boolean;
   onCloseMobile: () => void;
+  onDownloadHtml: () => void;
 }
 
 const NAV_ITEMS: {
@@ -53,6 +54,7 @@ export function Sidebar({
   dueWrongCount,
   mobileOpen,
   onCloseMobile,
+  onDownloadHtml,
 }: SidebarProps) {
   const pct =
     overallTotal > 0 ? Math.round((overallDone / overallTotal) * 100) : 0;
@@ -134,19 +136,14 @@ export function Sidebar({
         </div>
 
         <div className="space-y-1.5">
-          {typeof window !== 'undefined' &&
-            window.location.protocol !== 'file:' &&
-            !(window as unknown as { __STANDALONE_HTML__?: boolean })
-              .__STANDALONE_HTML__ && (
-              <a
-                href="./ke-hoach-on-thi-thang-1-2027.html"
-                download="ke-hoach-on-thi-thang-1-2027.html"
-                className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold text-white dark:text-[#0B1117] bg-[#166543] dark:bg-[#47C18C] hover:opacity-92 transition-opacity whitespace-nowrap shrink-0 cursor-pointer"
-              >
-                <Download className="w-3.5 h-3.5" />
-                <span>Tải file HTML (offline)</span>
-              </a>
-            )}
+          <button
+            type="button"
+            onClick={onDownloadHtml}
+            className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold text-white dark:text-[#0B1117] bg-[#166543] dark:bg-[#47C18C] hover:opacity-92 transition-opacity whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            <Download className="w-3.5 h-3.5" />
+            <span>Tải file HTML (offline)</span>
+          </button>
           <div className="flex items-center gap-1.5">
             <button
               type="button"
